@@ -11,23 +11,15 @@ import tensorflow as tf
 p = tf.placeholder(tf.float32, shape=[None, 5])
 logit_q = tf.placeholder(tf.float32, shape=[None, 5])
 q = tf.nn.softmax(logit_q)
-
 feed_dict = {
   p: [[0, 0, 0, 1, 0],
       [1, 0, 0, 0, 0]],
   logit_q: [[0.2, 0.2, 0.2, 0.2, 0.2],
             [0.3, 0.3, 0.2, 0.1, 0.1]]
 }
-
-
 init = tf.global_variables_initializer()
-
-
-with tf.Session() as sess:
-
-    
+with tf.Session() as sess:  
     sess.run(init)
-
     prob1 = tf.reduce_sum(-p * tf.log(q), axis =1)
     prob2 = p * -tf.log(q) + (1 - p) * -tf.log(1 - q)
     prob3 = p * -tf.log(tf.nn.softmax(logit_q)) + (1-p) * -tf.log(1-tf.nn.softmax(logit_q))
