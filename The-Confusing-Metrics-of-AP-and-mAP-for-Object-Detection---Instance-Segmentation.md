@@ -2,6 +2,8 @@ https://medium.com/@yanfengliux/the-confusing-metrics-of-ap-and-map-for-object-d
 
 https://medium.com/@jonathan_hui/map-mean-average-precision-for-object-detection-45c121a31173
 
+https://www.mathworks.com/help/vision/ref/evaluatesemanticsegmentation.html
+
 https://medium.com/@timothycarlen/understanding-the-map-evaluation-metric-for-object-detection-a07fe6962cf3
 
 https://medium.com/beyondminds/a-simple-guide-to-semantic-segmentation-effcf83e7e54
