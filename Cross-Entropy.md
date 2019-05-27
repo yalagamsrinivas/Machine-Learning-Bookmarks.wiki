@@ -4,6 +4,8 @@ https://towardsdatascience.com/understanding-binary-cross-entropy-log-loss-a-vis
 
 https://stackoverflow.com/questions/46291253/tensorflow-sigmoid-and-cross-entropy-vs-sigmoid-cross-entropy-with-logits
 
+
+#code
 import tensorflow as tf
 p = tf.placeholder(tf.float32, shape=[None, 5])
 logit_q = tf.placeholder(tf.float32, shape=[None, 5])
@@ -19,7 +21,7 @@ feed_dict = {
 
 init = tf.global_variables_initializer()
 
-# Start training
+
 with tf.Session() as sess:
 
     # Run the initializer
