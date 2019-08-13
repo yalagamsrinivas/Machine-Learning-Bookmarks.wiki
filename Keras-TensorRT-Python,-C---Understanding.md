@@ -7,3 +7,13 @@ https://medium.com/@r7vme/converting-neural-network-to-tensorrt-part-2-creating-
 https://github.com/Tutufa/TRT3_UFF_simple_example/blob/master/UFF_TensorRT3.ipynb
 
 https://github.com/ardianumam/Tensorflow-TensorRT
+
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-api/python_api/index.html
+
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-archived/tensorrt-502/tensorrt-api/index.html#api
+
+https://theailearner.com/2019/01/21/feeding-output-of-a-given-intermediate-layer-in-keras-as-the-input-to-another-network/
+
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-archived/tensorrt_304/tensorrt-api/topics/topics/workflows/tf_to_tensorrt.html
+
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-archived/tensorrt-515/tensorrt-developer-guide/index.html
