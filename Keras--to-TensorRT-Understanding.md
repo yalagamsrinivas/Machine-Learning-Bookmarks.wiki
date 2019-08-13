@@ -17,3 +17,5 @@ https://theailearner.com/2019/01/21/feeding-output-of-a-given-intermediate-layer
 https://docs.nvidia.com/deeplearning/sdk/tensorrt-archived/tensorrt_304/tensorrt-api/topics/topics/workflows/tf_to_tensorrt.html
 
 https://docs.nvidia.com/deeplearning/sdk/tensorrt-archived/tensorrt-515/tensorrt-developer-guide/index.html
+
+https://github.com/r7vme/tensorrt_l2norm_helper/blob/9462f7b3dd139193ae12a14314eecfd409145c5e/trt_l2norm_helper/l2norm_helper.cpp
