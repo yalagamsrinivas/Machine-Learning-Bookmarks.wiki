@@ -9,3 +9,7 @@ https://medium.com/@timothycarlen/understanding-the-map-evaluation-metric-for-ob
 https://medium.com/beyondminds/a-simple-guide-to-semantic-segmentation-effcf83e7e54
 
 https://medium.com/@arthur_ouaknine/review-of-deep-learning-algorithms-for-image-semantic-segmentation-509a600f7b57
+
+
+
+https://github.com/rafaelpadilla/Object-Detection-Metrics
