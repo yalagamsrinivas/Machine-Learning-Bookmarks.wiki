@@ -13,3 +13,5 @@ https://medium.com/@arthur_ouaknine/review-of-deep-learning-algorithms-for-image
 
 
 https://github.com/rafaelpadilla/Object-Detection-Metrics
+
+https://medium.com/@timothycarlen/understanding-the-map-evaluation-metric-for-object-detection-a07fe6962cf3
