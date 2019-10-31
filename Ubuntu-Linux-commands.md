@@ -1,6 +1,12 @@
 sudo pkill -f ros
+
+
 ps -u -f PID
+
+
 sudo kill -9 PID
+
+
 
 1. For PIP Installation:
 •	sudo pip2 install PACKAGENAME --proxy https://USERNAME:PASSWORD@gf-proxy.gf-world.com:8080/     for Python2.7
@@ -28,6 +34,7 @@ use_pip: true
 proxy_servers:
   http: http://USERNAME:YOURPASSWORD@149.238.224.16:8080
   https: http://USERNAME:YOURPASSWORD@149.238.224.16:8080
+
 
 for @ use %40
 
