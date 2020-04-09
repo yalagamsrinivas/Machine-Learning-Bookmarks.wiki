@@ -1,0 +1,1 @@
+https://aicheatsheets.com/static/pdfs/tensorflow_v_2.0.pdf
